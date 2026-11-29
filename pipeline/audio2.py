@@ -234,6 +234,6 @@ try:
         ln["words"] = [[w.word.strip(), ln["start"] + w.start, ln["start"] + w.end] for s_ in segs for w in s_.words]
 except Exception as e:
     print("no word timing:", e)
-json.dump({"steps": ep.get("steps", {}), "total": total, "scenes": scenes, "lines": timeline, "fix": ep["fix"],
+json.dump({"hook": ep.get("hook"), "steps": ep.get("steps", {}), "total": total, "scenes": scenes, "lines": timeline, "fix": ep["fix"],
            "keywords": ep["keywords"], "title": ep["title"]}, open(f"{OUT}/timeline.json", "w"))
 print("total", round(total, 2)); [print(s["name"], round(s["start"], 2), round(s["end"], 2)) for s in scenes]

@@ -6,6 +6,8 @@ import render as R
 import soundfile as sf
 
 LN = {l["id"]: l for l in LINES}
+ANT = "/usr/share/fonts/truetype/google-fonts/ofl/anton/" + [f for f in os.listdir("/usr/share/fonts/truetype/google-fonts/ofl/anton") if f.endswith(".ttf")][0]
+_AF = {}
 OWb = 8.5
 FONTD = "/usr/share/fonts/truetype/google-fonts/ofl/"
 
@@ -242,7 +244,15 @@ def sc_head(c, t, ops):
         scoop_char(c, 540, sy + 3 * math.sin(t * 3), 0.85, t, sm, look=(0.6, -0.4) if t > M2["start"] else (0, 0),
                    arms="up" if t > F3["start"] else "idle", squash=0.25 * math.sin(min(1, (t - hop_t) / 0.4) * math.pi), frost=frost)
     def labs(im):
-        if t < F1["start"] + F1["dur"] + 1.2: R.label(im, "INSIDE YOUR HEAD", 540, 300, 40, bg=(255, 225, 77))
+        hook = os.environ.get("OD_HOOK") or TL.get("hook")
+        if hook and t < 2.6:
+            d = ImageDraw.Draw(im); words = hook.upper().split(); mid = (len(words) + 1) // 2
+            for k, ln_ in enumerate((" ".join(words[:mid]), " ".join(words[mid:]))):
+                sz = int(104 * min(1, 0.6 + 0.4 * back(t / 0.3))); f = _AF.setdefault(("h", sz), ImageFont.truetype(ANT, sz))
+                tw = d.textlength(ln_, font=f); y = 250 + k * 118
+                d.text((540 - tw / 2 + 6, y + 8), ln_, font=f, fill=(0, 0, 0), stroke_width=12, stroke_fill=(0, 0, 0))
+                d.text((540 - tw / 2, y), ln_, font=f, fill=(255, 225, 77) if k else (255, 255, 255), stroke_width=12, stroke_fill=(0, 0, 0))
+        elif t < F1["start"] + F1["dur"] + 1.2: R.label(im, "INSIDE YOUR HEAD", 540, 300, 40, bg=(255, 225, 77))
         elif t < M2["start"]: R.label(im, "ROOF OF YOUR MOUTH", 540, 300, 40, bg=(255, 225, 77))
         elif t < F3["start"]: R.label(im, "TINY BLOOD VESSELS", 540, 300, 40, bg=(231, 76, 60), fg=(255, 255, 255))
         else: R.label(im, "PAIN NERVE", 540, 300, 40, bg=(255, 216, 74))
@@ -318,8 +328,6 @@ def sc_tips(c, t, ops, st, en):
     ops.append(lst)
 
 # ---------------- captions + frame ----------------
-ANT = FONTD + "anton/" + [f for f in os.listdir(FONTD + "anton") if f.endswith(".ttf")][0]
-_AF = {}
 def caption(img, t, Y):
     for st, en, g in R.CHUNKS:
         if st <= t < en:
@@ -385,7 +393,30 @@ def render_part(i0, i1, out):
     p.stdin.close(); p.wait()
     if p.returncode == 0: os.replace(out + ".tmp.mp4", out)
 
+def thumbnail(out, text1, text2):
+    TW, TH = 1280, 720
+    surf = cairo.ImageSurface(cairo.FORMAT_RGB24, TW, TH); c = cairo.Context(surf); c.set_antialias(cairo.ANTIALIAS_BEST)
+    g = cairo.RadialGradient(TW * 0.3, TH * 0.55, 40, TW * 0.3, TH * 0.55, 900)
+    g.add_color_stop_rgb(0, *hexc("#FF6B6B")[:3]); g.add_color_stop_rgb(1, *hexc("#7A1F2B")[:3]); c.set_source(g); c.paint()
+    c.save(); c.translate(TW * 0.3, TH * 0.55)
+    for k in range(16):
+        a = k * math.pi / 8; c.move_to(0, 0); c.arc(0, 0, 1400, a, a + 0.13); c.close_path(); c.set_source_rgba(1, 1, 1, 0.08); c.fill()
+    c.restore()
+    t = 99.0
+    brain_char(c, 360, 380, 0.95, t, "panic", look=(0.3, -0.2), alarm=0.8)
+    scoop_char(c, 640, 700, 0.95, t, "shock", look=(-1, -0.4), arms="up", frost=1.0)
+    for (x, y, r) in ((120, 120, 26), (600, 110, 20), (80, 520, 22), (560, 300, 16)): sparkle(c, x, y, r)
+    buf = np.ndarray((TH, TW, 4), np.uint8, surf.get_data()); img = Image.fromarray(buf[:, :, [2, 1, 0]].copy())
+    d = ImageDraw.Draw(img)
+    for k, (txt, col, sz) in enumerate(((text1, (255, 255, 255), 150), (text2, (255, 225, 77), 170))):
+        f = ImageFont.truetype(ANT, sz); tw = d.textlength(txt, font=f); x = 1240 - tw; y = 110 + k * 190
+        d.text((x + 8, y + 10), txt, font=f, fill=(0, 0, 0), stroke_width=16, stroke_fill=(0, 0, 0))
+        d.text((x, y), txt, font=f, fill=col, stroke_width=14, stroke_fill=(0, 0, 0))
+    img.save(out, quality=92)
+
 if __name__ == "__main__":
+    if sys.argv[1] == "thumb":
+        thumbnail(sys.argv[2], sys.argv[3], sys.argv[4]); sys.exit()
     if sys.argv[1] == "still":
         for tt in sys.argv[2:]: frame(float(tt)).save(f"{B}/s_{tt}.jpg", quality=88)
     else:
