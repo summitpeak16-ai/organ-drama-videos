@@ -1,0 +1,17 @@
+{
+  "title": "Why Do You Get Brain Freeze?",
+  "lines": [
+    {"id": "F1", "scene": "head", "who": "acid", "text": "Wheee! Super fast slurp, here I come!"},
+    {"id": "M1", "scene": "head", "who": "stomach", "text": "Whoa, slow down! You just hit the roof of the mouth."},
+    {"id": "F2", "scene": "head", "who": "acid", "text": "So? I'm just chilling up here."},
+    {"id": "M2", "scene": "head", "who": "stomach", "text": "Your cold squeezes the tiny blood vessels. Then they open wide, really fast!"},
+    {"id": "F3", "scene": "head", "who": "acid", "text": "Ooh, everything's rushing! What's that alarm?"},
+    {"id": "M3", "scene": "person", "who": "stomach", "text": "That's a nerve sending pain to me. Ouch! Brain freeze!"},
+    {"id": "F4", "scene": "tips", "who": "acid", "text": "So how do we stop it?"},
+    {"id": "M4", "scene": "tips", "who": "stomach", "text": "Press your tongue to the roof of your mouth, sip something warm, and eat cold treats slowly."},
+    {"id": "F5", "scene": "tips", "who": "acid", "text": "Follow for more Organ Drama!"}
+  ],
+  "steps": {},
+  "fix": ["Tongue on the roof of your mouth", "Sip something warm", "Eat cold treats slowly"],
+  "keywords": ["SLURP", "ROOF", "MOUTH", "CHILLING", "COLD", "SQUEEZES", "BLOOD", "VESSELS", "WIDE", "FAST", "RUSHING", "ALARM", "NERVE", "PAIN", "OUCH", "BRAIN", "FREEZE", "STOP", "TONGUE", "WARM", "SLOWLY", "FOLLOW", "ORGAN", "DRAMA"]
+}

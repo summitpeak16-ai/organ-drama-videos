@@ -1,0 +1,20 @@
+{
+  "title": "What Happens When You Lie Down Right After a Huge Meal",
+  "lines": [
+    {"id": "F1", "scene": "stomach", "who": "acid", "text": "Whoa! Turkey, stuffing, AND pie? We are so full!"},
+    {"id": "M1", "scene": "stomach", "who": "stomach", "text": "I know. I'm stretched like a balloon. Just... please, nobody lie down."},
+    {"id": "F2", "scene": "stomach", "who": "acid", "text": "Uh oh. He just lay down on the couch!"},
+    {"id": "M2", "scene": "stomach", "who": "stomach", "text": "Oh no. When he lies flat, I tip sideways... and you can slide right up to my top door."},
+    {"id": "F3", "scene": "stomach", "who": "acid", "text": "And you're so stretched, that door can't close. Wheee!"},
+    {"id": "M3", "scene": "stomach", "who": "stomach", "text": "Wait! That's the food pipe! It doesn't have a shield like me!"},
+    {"id": "F4", "scene": "couch", "who": "acid", "text": "Oops... it's burning!"},
+    {"id": "M4", "scene": "couch", "who": "stomach", "text": "That burning feeling in his chest? That's called heartburn."},
+    {"id": "F5", "scene": "compare", "who": "acid", "text": "So how do we stop it?"},
+    {"id": "M5", "scene": "compare", "who": "stomach", "text": "When he sits up, gravity keeps you down here. When he lies down, you can flow back up."},
+    {"id": "M6", "scene": "tips", "who": "stomach", "text": "So after a big meal, wait two to three hours before lying down, eat smaller portions, and keep your head raised."},
+    {"id": "F6", "scene": "tips", "who": "acid", "text": "Follow for more Organ Drama!"}
+  ],
+  "steps": {},
+  "fix": ["Wait 2-3 hours before lying down", "Eat smaller portions", "Keep your head raised"],
+  "keywords": ["AND", "PIE", "FULL", "BALLOON", "LIE", "DOWN", "LAY", "COUCH", "SIDEWAYS", "DOOR", "CLOSE", "FOOD", "PIPE", "SHIELD", "BURNING", "HEARTBURN", "STOP", "SITS", "UP", "GRAVITY", "LIES", "BACK", "TWO", "THREE", "HOURS", "SMALLER", "RAISED", "FOLLOW", "ORGAN", "DRAMA"]
+}
