@@ -1,0 +1,18 @@
+{
+  "title": "Why Do We Get Hiccups?",
+  "hook": "Why do we get hiccups?",
+  "lines": [
+    {"id": "F1", "scene": "inside", "who": "acid", "text": "Wheee! Fizzy soda bubbles, coming through!"},
+    {"id": "M1", "scene": "inside", "who": "stomach", "text": "Whoa! The stomach is puffing up and pressing on me, the diaphragm!"},
+    {"id": "F2", "scene": "inside", "who": "acid", "text": "The big dome muscle that helps you breathe?"},
+    {"id": "M2", "scene": "inside", "who": "stomach", "text": "Yep! And now I'm irritated. I spasm and yank air in super fast!"},
+    {"id": "F3", "scene": "inside", "who": "acid", "text": "Then the vocal cords slam shut!"},
+    {"id": "M3", "scene": "person", "who": "stomach", "text": "That snap makes the hic sound. Hic!"},
+    {"id": "F4", "scene": "tips", "who": "acid", "text": "Okay, how do we stop it?"},
+    {"id": "M4", "scene": "tips", "who": "stomach", "text": "Sip cold water slowly, hold your breath for a few seconds, and eat slowly. Go easy on the fizz."},
+    {"id": "F5", "scene": "tips", "who": "acid", "text": "Follow for more Organ Drama!"}
+  ],
+  "steps": {},
+  "fix": ["Sip cold water slowly", "Hold your breath a few seconds", "Eat slowly, go easy on fizz"],
+  "keywords": ["FIZZY", "SODA", "BUBBLES", "STOMACH", "PUFFING", "DIAPHRAGM", "DOME", "MUSCLE", "BREATHE", "IRRITATED", "SPASM", "AIR", "FAST", "VOCAL", "CORDS", "SHUT", "SNAP", "HIC", "STOP", "COLD", "WATER", "BREATH", "SLOWLY", "FIZZ", "FOLLOW", "ORGAN", "DRAMA"]
+}
