@@ -1,0 +1,18 @@
+{
+  "title": "Why Does Your Foot Fall Asleep?",
+  "hook": "Why does your foot fall asleep?",
+  "lines": [
+    {"id": "F1", "scene": "inside", "who": "acid", "text": "Uh oh! They've been sitting on their foot way too long!"},
+    {"id": "M1", "scene": "inside", "who": "stomach", "text": "Ouch! They're squishing me! I'm the nerve that carries messages from the foot to the brain."},
+    {"id": "F2", "scene": "inside", "who": "acid", "text": "I can barely squeeze through this blood vessel!"},
+    {"id": "M2", "scene": "inside", "who": "stomach", "text": "With all this pressure, my signals get scrambled. The brain stops hearing from the foot."},
+    {"id": "F3", "scene": "inside", "who": "acid", "text": "So the foot goes numb? It's asleep!"},
+    {"id": "M3", "scene": "person", "who": "stomach", "text": "Then they stand up, and I wake up all at once. Pins and needles!"},
+    {"id": "F4", "scene": "tips", "who": "acid", "text": "Ooh, how do we stop it?"},
+    {"id": "M4", "scene": "tips", "who": "stomach", "text": "Shift positions often, don't sit on your legs, and wiggle your toes to wake it up."},
+    {"id": "F5", "scene": "tips", "who": "acid", "text": "Follow for more Organ Drama!"}
+  ],
+  "steps": {},
+  "fix": ["Shift positions often", "Don't sit on your legs", "Wiggle your toes"],
+  "keywords": ["FOOT", "TOO", "LONG", "SQUISHING", "NERVE", "MESSAGES", "BRAIN", "SQUEEZE", "BLOOD", "VESSEL", "PRESSURE", "SIGNALS", "SCRAMBLED", "NUMB", "ASLEEP", "STAND", "WAKE", "PINS", "NEEDLES", "STOP", "SHIFT", "POSITIONS", "LEGS", "WIGGLE", "TOES", "FOLLOW", "ORGAN", "DRAMA"]
+}
