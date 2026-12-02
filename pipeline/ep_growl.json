@@ -1,0 +1,18 @@
+{
+  "title": "Why Does Your Stomach Growl?",
+  "hook": "Why does your stomach growl?",
+  "lines": [
+    {"id": "F1", "scene": "inside", "who": "acid", "text": "Wheee! Last crumb of lunch, coming through!"},
+    {"id": "M1", "scene": "inside", "who": "stomach", "text": "Hey, little crumb! It's been two hours. Time to clean house!"},
+    {"id": "F2", "scene": "inside", "who": "acid", "text": "Whoa! Why is everything squeezing?"},
+    {"id": "M2", "scene": "inside", "who": "stomach", "text": "My muscles send a wave to sweep leftovers, gas and juices down to the gut."},
+    {"id": "F3", "scene": "inside", "who": "acid", "text": "And with no food to muffle it?"},
+    {"id": "M3", "scene": "person", "who": "stomach", "text": "The gas gurgles and echoes. Grrrowl!"},
+    {"id": "F4", "scene": "tips", "who": "acid", "text": "So how do we quiet it?"},
+    {"id": "M4", "scene": "tips", "who": "stomach", "text": "Eat regular meals, sip some water, and eat slowly so you swallow less air."},
+    {"id": "F5", "scene": "tips", "who": "acid", "text": "Follow for more Organ Drama!"}
+  ],
+  "steps": {},
+  "fix": ["Eat regular meals", "Sip some water", "Eat slowly, swallow less air"],
+  "keywords": ["CRUMB", "LUNCH", "TWO", "HOURS", "CLEAN", "HOUSE", "SQUEEZING", "MUSCLES", "WAVE", "SWEEP", "LEFTOVERS", "GAS", "JUICES", "GUT", "FOOD", "MUFFLE", "GURGLES", "ECHOES", "GRRROWL!", "GRRROWL", "QUIET", "REGULAR", "MEALS", "WATER", "SLOWLY", "AIR", "FOLLOW", "ORGAN", "DRAMA"]
+}
