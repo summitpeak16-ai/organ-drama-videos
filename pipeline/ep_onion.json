@@ -1,0 +1,18 @@
+{
+  "title": "Why Do Onions Make You Cry?",
+  "hook": "Why do onions make you cry?",
+  "lines": [
+    {"id": "F1", "scene": "inside", "who": "acid", "text": "Surprise! I'm onion gas, and I'm floating up to your eyes!"},
+    {"id": "M1", "scene": "inside", "who": "stomach", "text": "Oh no! When a knife breaks onion cells, they release a stinging gas."},
+    {"id": "F2", "scene": "inside", "who": "acid", "text": "That's me! I drift up and land right on your eye."},
+    {"id": "M2", "scene": "inside", "who": "stomach", "text": "Ouch! You sting my nerves, so I tell the tear glands: flood it out!"},
+    {"id": "F3", "scene": "inside", "who": "acid", "text": "Whoa! A wave of tears is washing me away!"},
+    {"id": "M3", "scene": "person", "who": "stomach", "text": "That's why chopping onions makes you cry. Your eyes are just cleaning themselves."},
+    {"id": "F4", "scene": "tips", "who": "acid", "text": "So how do we stop onion tears?"},
+    {"id": "M4", "scene": "tips", "who": "stomach", "text": "Chill the onion first, use a sharp knife, and cut near a fan or an open window."},
+    {"id": "F5", "scene": "tips", "who": "acid", "text": "Follow for more Organ Drama!"}
+  ],
+  "steps": {},
+  "fix": ["Chill the onion first", "Use a sharp knife", "Cut near a fan or window"],
+  "keywords": ["SURPRISE", "ONION", "ONIONS", "GAS", "FLOATING", "EYES", "EYE", "KNIFE", "BREAKS", "CELLS", "STINGING", "DRIFT", "OUCH", "STING", "NERVES", "TEAR", "TEARS", "GLANDS", "FLOOD", "WAVE", "WASHING", "CRY", "CLEANING", "STOP", "CHILL", "SHARP", "FAN", "WINDOW", "FOLLOW", "ORGAN", "DRAMA"]
+}
