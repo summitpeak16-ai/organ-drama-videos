@@ -1,0 +1,92 @@
+{
+ "title": "Why Do Knuckles Crack?",
+ "hook": "Why do your knuckles crack?",
+ "lines": [
+  {
+   "id": "F1",
+   "scene": "inside",
+   "who": "acid",
+   "text": "Pop! Wait, where did I just come from?"
+  },
+  {
+   "id": "M1",
+   "scene": "inside",
+   "who": "stomach",
+   "text": "Hi! I'm a knuckle joint. Someone just pulled my bones apart."
+  },
+  {
+   "id": "F2",
+   "scene": "inside",
+   "who": "acid",
+   "text": "And that made me appear?"
+  },
+  {
+   "id": "M2",
+   "scene": "inside",
+   "who": "stomach",
+   "text": "Yep! I'm full of slippery joint fluid. Stretch me, and the pressure drops."
+  },
+  {
+   "id": "F3",
+   "scene": "inside",
+   "who": "acid",
+   "text": "So gas pops out of the fluid as a bubble. That's me!"
+  },
+  {
+   "id": "M3",
+   "scene": "person",
+   "who": "stomach",
+   "text": "That's the crack you hear. Then I need about twenty minutes to reset."
+  },
+  {
+   "id": "F4",
+   "scene": "tips",
+   "who": "acid",
+   "text": "But does cracking cause arthritis?"
+  },
+  {
+   "id": "M4",
+   "scene": "tips",
+   "who": "stomach",
+   "text": "Studies say no. It's harmless for most people. But if it hurts or swells, see a doctor."
+  },
+  {
+   "id": "F5",
+   "scene": "tips",
+   "who": "acid",
+   "text": "Follow for more Organ Drama!"
+  }
+ ],
+ "steps": {},
+ "fix": [
+  "No proven link to arthritis",
+  "Harmless for most people",
+  "Pain or swelling? See a doctor"
+ ],
+ "keywords": [
+  "POP",
+  "KNUCKLE",
+  "JOINT",
+  "BONES",
+  "APART",
+  "FLUID",
+  "SLIPPERY",
+  "STRETCH",
+  "PRESSURE",
+  "DROPS",
+  "GAS",
+  "BUBBLE",
+  "CRACK",
+  "TWENTY",
+  "MINUTES",
+  "ARTHRITIS",
+  "NO",
+  "HARMLESS",
+  "HURTS",
+  "SWELLS",
+  "DOCTOR",
+  "FOLLOW",
+  "ORGAN",
+  "DRAMA"
+ ]
+}
