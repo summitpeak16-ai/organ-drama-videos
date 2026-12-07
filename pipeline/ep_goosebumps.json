@@ -1,0 +1,19 @@
+{
+ "title": "Why Do We Get Goosebumps?",
+ "hook": "Why do we get goosebumps?",
+ "lines": [
+  {"id": "F1", "scene": "inside", "who": "acid", "text": "Brrr! I'm a tiny snowflake, and I just landed on your arm!"},
+  {"id": "M1", "scene": "inside", "who": "stomach", "text": "Hi, I'm the Skin. Ooh, you're cold! Time for goosebumps."},
+  {"id": "F2", "scene": "inside", "who": "acid", "text": "Goosebumps? What are those?"},
+  {"id": "M2", "scene": "inside", "who": "stomach", "text": "Every hair has a tiny muscle at its root. My nerves tell them all to squeeze!"},
+  {"id": "F3", "scene": "inside", "who": "acid", "text": "Whoa! The hairs are standing straight up, and the skin goes bumpy!"},
+  {"id": "M3", "scene": "person", "who": "stomach", "text": "Furry animals do this to fluff up their fur and trap warm air. Scary movies or great music can trigger it too."},
+  {"id": "F4", "scene": "person", "who": "acid", "text": "But you hardly have any fur. So now you just look bumpy!"},
+  {"id": "M4", "scene": "tips", "who": "stomach", "text": "So wear layers, keep moving to make heat, and relax. Goosebumps are totally harmless."},
+  {"id": "F5", "scene": "tips", "who": "acid", "text": "Tomorrow: why do your ears pop? Follow so you don't miss it!"}
+ ],
+ "steps": {},
+ "fix": ["Wear layers", "Keep moving", "They're harmless"],
+ "keywords": ["SNOWFLAKE", "ARM", "SKIN", "COLD", "GOOSEBUMPS", "HAIR", "MUSCLE", "ROOT", "NERVES", "SQUEEZE", "HAIRS", "STANDING", "UP", "BUMPY", "FURRY", "FUR", "FLUFF", "TRAP", "WARM", "AIR", "SCARY", "MUSIC", "LAYERS", "MOVING", "HEAT", "HARMLESS", "TOMORROW", "EARS", "POP", "FOLLOW", "MISS", "BRRR"],
+ "next": "Why do your ears pop?"
+}
