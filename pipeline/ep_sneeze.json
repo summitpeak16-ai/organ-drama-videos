@@ -54,7 +54,7 @@
    "id": "F5",
    "scene": "tips",
    "who": "acid",
-   "text": "Follow for more Organ Drama!"
+   "text": "Tomorrow: why do we get goosebumps? Follow so you don't miss it!"
   }
  ],
  "steps": {},
@@ -94,6 +94,10 @@
   "MOUTH",
   "TINY",
   "SPECK",
-  "NEVER"
- ]
+  "NEVER",
+  "TOMORROW",
+  "GOOSEBUMPS",
+  "MISS"
+ ],
+ "next": "Why do we get goosebumps?"
 }

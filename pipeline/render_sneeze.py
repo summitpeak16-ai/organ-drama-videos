@@ -372,9 +372,23 @@ def sc_tips(c, t, ops, st, en):
                 d.line((78, y + 50, 92, y + 64, 112, y + 36), fill=(255, 255, 255), width=10)
                 d.text((146, y + 24), it, font=f, fill=(20, 20, 20))
         if end > 0.02:
-            b_ = back(end); f2 = mont(max(8, int(50 * b_))); msg = "FOLLOW FOR MORE ORGAN DRAMA"; tw = d.textlength(msg, font=f2)
-            d.rounded_rectangle((540 - tw / 2 - 34, 450, 540 + tw / 2 + 34, 450 + 96 * b_), radius=48, fill=(231, 76, 60), outline=(0, 0, 0), width=7)
-            d.text((540 - tw / 2, 464), msg, font=f2, fill=(255, 255, 255))
+            nxt = (TL.get("next") or os.environ.get("OD_NEXT") or "").upper()
+            b_ = back(end)
+            if nxt:
+                f1 = mont(max(8, int(40 * b_))); m1 = "TOMORROW:"; tw = d.textlength(m1, font=f1)
+                d.text((540 - tw / 2, 372), m1, font=f1, fill=(20, 20, 20))
+                f3 = _AF.setdefault(("nx", int(92 * b_)), ImageFont.truetype(ANT, max(8, int(92 * b_)))); tw = d.textlength(nxt, font=f3)
+                while tw > 980 and f3.size > 40:
+                    f3 = ImageFont.truetype(ANT, f3.size - 6); tw = d.textlength(nxt, font=f3)
+                d.text((540 - tw / 2 + 5, 430 + 7), nxt, font=f3, fill=(0, 0, 0), stroke_width=11, stroke_fill=(0, 0, 0))
+                d.text((540 - tw / 2, 430), nxt, font=f3, fill=(255, 225, 77), stroke_width=11, stroke_fill=(0, 0, 0))
+            yb = 580 if nxt else 450
+            f2 = mont(max(8, int(50 * b_))); msg = "FOLLOW SO YOU DON'T MISS IT" if nxt else "FOLLOW FOR MORE ORGAN DRAMA"; tw = d.textlength(msg, font=f2)
+            d.rounded_rectangle((540 - tw / 2 - 34, yb, 540 + tw / 2 + 34, yb + 96 * b_), radius=48, fill=(231, 76, 60), outline=(0, 0, 0), width=7)
+            d.text((540 - tw / 2, yb + 14), msg, font=f2, fill=(255, 255, 255))
+        fc = mont(36); mc = "COMMENT A TOPIC FOR NEXT TIME!"; tw = d.textlength(mc, font=fc)
+        d.rounded_rectangle((540 - tw / 2 - 28, 1690, 540 + tw / 2 + 28, 1770), radius=40, fill=(255, 255, 255), outline=(0, 0, 0), width=6)
+        d.text((540 - tw / 2, 1708), mc, font=fc, fill=(20, 20, 20))
     ops.append(lst)
 
 # ---------------- audio ----------------
