@@ -1,0 +1,19 @@
+{
+ "title": "Why Do Your Ears Pop?",
+ "hook": "Why do your ears pop?",
+ "lines": [
+  {"id": "F1", "scene": "inside", "who": "acid", "text": "Wheee! I'm a tiny air bubble, and this plane is going up!"},
+  {"id": "M1", "scene": "inside", "who": "stomach", "text": "Hi, I'm the Eardrum. Uh oh, the air pressure outside is dropping!"},
+  {"id": "F2", "scene": "inside", "who": "acid", "text": "Why are you bulging like a balloon?"},
+  {"id": "M2", "scene": "inside", "who": "stomach", "text": "The air behind me is pushing harder than the air outside. I'm stretched tight!"},
+  {"id": "F3", "scene": "inside", "who": "acid", "text": "Ouch! No wonder your ear feels stuffy. How do we fix it?"},
+  {"id": "M3", "scene": "person", "who": "stomach", "text": "Swallow! That opens a tiny tube to your throat, and air rushes through to even things out."},
+  {"id": "F4", "scene": "person", "who": "acid", "text": "Pop! That's the sound you hear. Ahh, much better!"},
+  {"id": "M4", "scene": "tips", "who": "stomach", "text": "So swallow or chew gum, yawn big, or pinch your nose and blow gently."},
+  {"id": "F5", "scene": "tips", "who": "acid", "text": "Tomorrow: why do you get dizzy when you stand up? Follow so you don't miss it!"}
+ ],
+ "steps": {},
+ "fix": ["Swallow or chew gum", "Yawn big", "Pinch nose, blow gently"],
+ "keywords": ["AIR", "BUBBLE", "PLANE", "UP", "EARDRUM", "PRESSURE", "DROPPING", "BULGING", "BALLOON", "PUSHING", "HARDER", "STRETCHED", "TIGHT", "OUCH", "STUFFY", "FIX", "SWALLOW", "TUBE", "THROAT", "RUSHES", "EVEN", "POP", "SOUND", "BETTER", "GUM", "YAWN", "PINCH", "NOSE", "GENTLY", "TOMORROW", "DIZZY", "STAND", "FOLLOW", "MISS"],
+ "next": "Why do you get dizzy when you stand up?"
+}
