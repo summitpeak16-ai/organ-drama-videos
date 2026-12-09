@@ -1,0 +1,19 @@
+{
+ "title": "Why Do You Get Dizzy When You Stand Up?",
+ "hook": "Why do you get dizzy standing up?",
+ "lines": [
+  {"id": "F1", "scene": "inside", "who": "acid", "text": "Whoa! I'm a tiny red blood cell, and this person just jumped off the couch!"},
+  {"id": "M1", "scene": "inside", "who": "stomach", "text": "Hi, I'm the Heart. Uh oh, gravity is pulling blood down into the legs!"},
+  {"id": "F2", "scene": "inside", "who": "acid", "text": "Wheee! I'm sliding down! Is that bad?"},
+  {"id": "M2", "scene": "inside", "who": "stomach", "text": "Less blood comes back to me, so less gets pumped up to the brain for a few seconds."},
+  {"id": "F3", "scene": "inside", "who": "acid", "text": "So the brain runs low on blood. That's the dizzy feeling?"},
+  {"id": "M3", "scene": "person", "who": "stomach", "text": "Yep! Then pressure sensors in the neck tell me to beat faster and squeeze the blood vessels."},
+  {"id": "F4", "scene": "person", "who": "acid", "text": "Whoosh! I'm zooming back up! Dizziness gone!"},
+  {"id": "M4", "scene": "tips", "who": "stomach", "text": "So stand up slowly, drink enough water, and squeeze your leg muscles first."},
+  {"id": "F5", "scene": "tips", "who": "acid", "text": "Tomorrow: why do you get chills with a fever? Follow so you don't miss it!"}
+ ],
+ "steps": {},
+ "fix": ["Stand up slowly", "Drink enough water", "Squeeze leg muscles"],
+ "keywords": ["RED", "BLOOD", "CELL", "JUMPED", "COUCH", "HEART", "GRAVITY", "PULLING", "DOWN", "LEGS", "SLIDING", "BAD", "LESS", "PUMPED", "BRAIN", "SECONDS", "LOW", "DIZZY", "PRESSURE", "SENSORS", "NECK", "FASTER", "SQUEEZE", "VESSELS", "WHOOSH", "ZOOMING", "UP", "GONE", "SLOWLY", "WATER", "MUSCLES", "TOMORROW", "CHILLS", "FEVER", "FOLLOW", "MISS"],
+ "next": "Why do you get chills with a fever?"
+}
