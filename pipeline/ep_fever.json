@@ -1,0 +1,19 @@
+{
+ "title": "Why Do You Get Chills With a Fever?",
+ "hook": "Why do fevers make you shiver?",
+ "lines": [
+  {"id": "F1", "scene": "inside", "who": "acid", "text": "Brrr! Why is this person shivering under three blankets when they're burning up?"},
+  {"id": "M1", "scene": "inside", "who": "stomach", "text": "Hi, I'm the Brain. My thermostat just got a message from the immune system."},
+  {"id": "F2", "scene": "inside", "who": "acid", "text": "That was me! I'm a white blood cell, and I'm fighting germs!"},
+  {"id": "M2", "scene": "inside", "who": "stomach", "text": "Your signals told me to turn the body's thermostat up a few degrees."},
+  {"id": "F3", "scene": "inside", "who": "acid", "text": "So now the body feels too cold for the new setting?"},
+  {"id": "M3", "scene": "person", "who": "stomach", "text": "Exactly! So I make the muscles shiver and tighten skin blood vessels to make heat. Those are the chills!"},
+  {"id": "F4", "scene": "person", "who": "acid", "text": "And when the germs are beaten, the thermostat drops, and you sweat it out!"},
+  {"id": "M4", "scene": "tips", "who": "stomach", "text": "So rest, drink plenty of fluids, and see a doctor if the fever is very high or won't go away."},
+  {"id": "F5", "scene": "tips", "who": "acid", "text": "Tomorrow: why do your fingers wrinkle in water? Follow so you don't miss it!"}
+ ],
+ "steps": {},
+ "fix": ["Rest", "Drink plenty of fluids", "See a doctor if it's high"],
+ "keywords": ["BRRR", "SHIVERING", "BLANKETS", "BURNING", "BRAIN", "THERMOSTAT", "MESSAGE", "IMMUNE", "WHITE", "BLOOD", "CELL", "FIGHTING", "GERMS", "SIGNALS", "UP", "DEGREES", "COLD", "SETTING", "SHIVER", "MUSCLES", "TIGHTEN", "HEAT", "CHILLS", "BEATEN", "DROPS", "SWEAT", "REST", "FLUIDS", "DOCTOR", "HIGH", "TOMORROW", "FINGERS", "WRINKLE", "WATER", "FOLLOW", "MISS"],
+ "next": "Why do your fingers wrinkle in water?"
+}
