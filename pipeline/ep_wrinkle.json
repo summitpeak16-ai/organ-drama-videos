@@ -1,0 +1,19 @@
+{
+ "title": "Why Do Your Fingers Wrinkle in Water?",
+ "hook": "Why do wet fingers wrinkle?",
+ "lines": [
+  {"id": "F1", "scene": "inside", "who": "acid", "text": "Splash! I'm a water drop, and this person has been in the bath for twenty minutes!"},
+  {"id": "M1", "scene": "inside", "who": "stomach", "text": "Hi, I'm the Skin on your fingertips. And look, I'm getting all wrinkly!"},
+  {"id": "F2", "scene": "inside", "who": "acid", "text": "Ha! Is that because you soaked up too much water?"},
+  {"id": "M2", "scene": "inside", "who": "stomach", "text": "Not exactly! My nerves tell the tiny blood vessels under me to squeeze tight."},
+  {"id": "F3", "scene": "inside", "who": "acid", "text": "So the skin on top sinks and folds into little ridges?"},
+  {"id": "M3", "scene": "person", "who": "stomach", "text": "Yes! Scientists think those ridges may help you grip wet things, like tire treads in the rain."},
+  {"id": "F4", "scene": "person", "who": "acid", "text": "Whoa, so wrinkly fingers are a superpower!"},
+  {"id": "M4", "scene": "tips", "who": "stomach", "text": "So dry your hands well, moisturize after long soaks, and relax. The wrinkles fade in minutes."},
+  {"id": "F5", "scene": "tips", "who": "acid", "text": "Tomorrow: why do screens make your eyes tired? Follow so you don't miss it!"}
+ ],
+ "steps": {},
+ "fix": ["Dry your hands well", "Moisturize after soaks", "Wrinkles fade in minutes"],
+ "keywords": ["SPLASH", "WATER", "DROP", "BATH", "TWENTY", "SKIN", "FINGERTIPS", "WRINKLY", "SOAKED", "NERVES", "BLOOD", "VESSELS", "SQUEEZE", "TIGHT", "SINKS", "FOLDS", "RIDGES", "GRIP", "WET", "TIRE", "TREADS", "RAIN", "SUPERPOWER", "DRY", "HANDS", "MOISTURIZE", "SOAKS", "FADE", "MINUTES", "TOMORROW", "SCREENS", "EYES", "TIRED", "FOLLOW", "MISS"],
+ "next": "Why do screens make your eyes tired?"
+}
