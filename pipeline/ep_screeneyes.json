@@ -1,0 +1,19 @@
+{
+ "title": "Why Do Screens Make Your Eyes Tired?",
+ "hook": "Why do screens tire your eyes?",
+ "lines": [
+  {"id": "F1", "scene": "inside", "who": "acid", "text": "Hi, I'm a Tear! This person has stared at their phone for two hours!"},
+  {"id": "M1", "scene": "inside", "who": "stomach", "text": "And I'm the Eye. I feel so dry and tired!"},
+  {"id": "F2", "scene": "inside", "who": "acid", "text": "Why? Is the screen wearing you out?"},
+  {"id": "M2", "scene": "inside", "who": "stomach", "text": "When you stare at a screen, you blink way less, so I dry out."},
+  {"id": "F3", "scene": "inside", "who": "acid", "text": "And your focus muscle squeezes the whole time to see up close?"},
+  {"id": "M3", "scene": "person", "who": "stomach", "text": "Yes! It never gets to relax, so eyes ache, burn, and get blurry."},
+  {"id": "F4", "scene": "person", "who": "acid", "text": "Oh no, poor tired eyes!"},
+  {"id": "M4", "scene": "tips", "who": "stomach", "text": "Every twenty minutes, look twenty feet away for twenty seconds. Blink often, and keep the screen at arm's length."},
+  {"id": "F5", "scene": "tips", "who": "acid", "text": "Tomorrow: why does your nose run in the cold? Follow so you don't miss it!"}
+ ],
+ "steps": {},
+ "fix": ["The 20-20-20 rule", "Blink often", "Screen at arm's length"],
+ "keywords": ["TEAR", "STARED", "PHONE", "TWO", "HOURS", "EYE", "DRY", "TIRED", "SCREEN", "STARE", "BLINK", "LESS", "FOCUS", "MUSCLE", "SQUEEZES", "CLOSE", "RELAX", "ACHE", "BURN", "BLURRY", "TWENTY", "MINUTES", "FEET", "SECONDS", "OFTEN", "ARM'S", "LENGTH", "TOMORROW", "NOSE", "RUN", "COLD", "FOLLOW", "MISS"],
+ "next": "Why does your nose run in the cold?"
+}
