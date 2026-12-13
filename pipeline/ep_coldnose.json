@@ -1,0 +1,19 @@
+{
+ "title": "Why Does Your Nose Run in the Cold?",
+ "hook": "Why does cold make your nose run?",
+ "lines": [
+  {"id": "F1", "scene": "inside", "who": "acid", "text": "Brrr! I'm a puff of Cold Air, and I just flew up this nose!"},
+  {"id": "M1", "scene": "inside", "who": "stomach", "text": "And I'm the Nose. Whoa, you're freezing and bone dry!"},
+  {"id": "F2", "scene": "inside", "who": "acid", "text": "Is that why you're dripping everywhere?"},
+  {"id": "M2", "scene": "inside", "who": "stomach", "text": "Yes! I must warm and wet you before you reach the lungs, so I flood myself with extra mucus."},
+  {"id": "F3", "scene": "inside", "who": "acid", "text": "And when warm breath goes out, it cools into water drops?"},
+  {"id": "M3", "scene": "person", "who": "stomach", "text": "Exactly, like fog on a cold window. Drip, drip, runny nose!"},
+  {"id": "F4", "scene": "person", "who": "acid", "text": "So it's normal, not a cold!"},
+  {"id": "M4", "scene": "tips", "who": "stomach", "text": "Wrap a scarf over your nose, run a humidifier indoors, and keep tissues handy."},
+  {"id": "F5", "scene": "tips", "who": "acid", "text": "Tomorrow: why do you pee more when it's cold? Follow so you don't miss it!"}
+ ],
+ "steps": {},
+ "fix": ["Scarf over your nose", "Humidifier indoors", "Keep tissues handy"],
+ "keywords": ["BRRR", "COLD", "AIR", "NOSE", "FREEZING", "DRY", "DRIPPING", "WARM", "WET", "LUNGS", "FLOOD", "EXTRA", "MUCUS", "BREATH", "COOLS", "WATER", "DROPS", "FOG", "WINDOW", "DRIP", "RUNNY", "NORMAL", "SCARF", "HUMIDIFIER", "TISSUES", "TOMORROW", "PEE", "FOLLOW", "MISS"],
+ "next": "Why do you pee more when it's cold?"
+}
