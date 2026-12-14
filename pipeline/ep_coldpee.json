@@ -1,0 +1,19 @@
+{
+ "title": "Why Do You Pee More When It's Cold?",
+ "hook": "Why does cold make you pee?",
+ "lines": [
+  {"id": "F1", "scene": "inside", "who": "acid", "text": "Brrr! I'm a water drop, and this person just stepped into the freezing cold!"},
+  {"id": "M1", "scene": "inside", "who": "stomach", "text": "I'm the Kidney. Whoa, here comes a flood of extra blood!"},
+  {"id": "F2", "scene": "inside", "who": "acid", "text": "Why is it all rushing to the middle?"},
+  {"id": "M2", "scene": "inside", "who": "stomach", "text": "Cold makes the vessels in your skin squeeze tight, pushing blood inside to keep your core warm."},
+  {"id": "F3", "scene": "inside", "who": "acid", "text": "And now there's too much fluid in here?"},
+  {"id": "M3", "scene": "inside", "who": "stomach", "text": "Yes! So I filter out extra water and send it to the bladder."},
+  {"id": "F4", "scene": "person", "who": "acid", "text": "So that's why cold days send you running to the bathroom!"},
+  {"id": "M4", "scene": "tips", "who": "stomach", "text": "So bundle up, keep drinking water in the cold, and don't hold it in."},
+  {"id": "F5", "scene": "tips", "who": "acid", "text": "Tomorrow: why do you get hangry? Follow so you don't miss it!"}
+ ],
+ "steps": {},
+ "fix": ["Bundle up, stay warm", "Keep drinking water", "Don't hold it in"],
+ "keywords": ["BRRR", "WATER", "DROP", "FREEZING", "COLD", "KIDNEY", "FLOOD", "EXTRA", "BLOOD", "RUSHING", "MIDDLE", "VESSELS", "SKIN", "SQUEEZE", "TIGHT", "INSIDE", "CORE", "WARM", "FLUID", "FILTER", "BLADDER", "RUNNING", "BATHROOM", "BUNDLE", "DRINKING", "HOLD", "TOMORROW", "HANGRY", "FOLLOW", "MISS"],
+ "next": "Why do you get hangry?"
+}
