@@ -1,0 +1,19 @@
+{
+ "title": "Why Do You Get Hangry?",
+ "hook": "Why does hunger make you angry?",
+ "lines": [
+  {"id": "F1", "scene": "inside", "who": "acid", "text": "Hey! I'm Sugar, and this person skipped lunch. Where did all my friends go?"},
+  {"id": "M1", "scene": "inside", "who": "stomach", "text": "I'm the Brain. I run on sugar, and my fuel is getting low!"},
+  {"id": "F2", "scene": "inside", "who": "acid", "text": "Uh oh. So what do you do now?"},
+  {"id": "M2", "scene": "inside", "who": "stomach", "text": "I sound the alarm! Stress hormones rush out and tell the liver to release stored sugar."},
+  {"id": "F3", "scene": "inside", "who": "acid", "text": "My friends are back! But why are you so grumpy?"},
+  {"id": "M3", "scene": "inside", "who": "stomach", "text": "Those same stress hormones can make me jumpy, cranky, and quick to snap."},
+  {"id": "F4", "scene": "person", "who": "acid", "text": "So that's why one slow driver feels like the end of the world!"},
+  {"id": "M4", "scene": "tips", "who": "stomach", "text": "So don't skip meals, pair carbs with protein, and pack a healthy snack."},
+  {"id": "F5", "scene": "tips", "who": "acid", "text": "Tomorrow: why do you get morning breath? Follow so you don't miss it!"}
+ ],
+ "steps": {},
+ "fix": ["Don't skip meals", "Pair carbs with protein", "Pack a healthy snack"],
+ "keywords": ["SUGAR", "SKIPPED", "LUNCH", "FRIENDS", "BRAIN", "FUEL", "LOW", "ALARM", "STRESS", "HORMONES", "LIVER", "STORED", "BACK", "GRUMPY", "JUMPY", "CRANKY", "SNAP", "SLOW", "DRIVER", "END", "WORLD", "SKIP", "MEALS", "CARBS", "PROTEIN", "HEALTHY", "SNACK", "TOMORROW", "MORNING", "BREATH", "FOLLOW", "MISS"],
+ "next": "Why do you get morning breath?"
+}
