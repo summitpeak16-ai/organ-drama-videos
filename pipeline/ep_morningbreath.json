@@ -1,0 +1,19 @@
+{
+ "title": "Why Do You Get Morning Breath?",
+ "hook": "Why does morning breath stink?",
+ "lines": [
+  {"id": "F1", "scene": "inside", "who": "acid", "text": "Yuck! Who made that smell? I'm a drop of Spit, and I just woke up!"},
+  {"id": "M1", "scene": "inside", "who": "stomach", "text": "Sorry! I'm the Tongue. It was a very long, very dry night."},
+  {"id": "F2", "scene": "inside", "who": "acid", "text": "Wait, where did all the spit go?"},
+  {"id": "M2", "scene": "inside", "who": "stomach", "text": "When you sleep, your mouth makes much less spit, so nothing rinses the germs away."},
+  {"id": "F3", "scene": "inside", "who": "acid", "text": "So the germs threw a party on you all night?"},
+  {"id": "M3", "scene": "inside", "who": "stomach", "text": "Yep! They eat leftover food bits and let out stinky sulfur gas, like rotten eggs."},
+  {"id": "F4", "scene": "person", "who": "acid", "text": "And if you snore with your mouth open, it gets even drier and stinkier!"},
+  {"id": "M4", "scene": "tips", "who": "stomach", "text": "So brush and floss before bed, clean your tongue, and drink some water."},
+  {"id": "F5", "scene": "tips", "who": "acid", "text": "Tomorrow: why does spicy food burn? Follow so you don't miss it!"}
+ ],
+ "steps": {},
+ "fix": ["Brush + floss before bed", "Clean your tongue", "Drink some water"],
+ "keywords": ["YUCK", "SMELL", "SPIT", "WOKE", "TONGUE", "LONG", "DRY", "NIGHT", "SLEEP", "LESS", "RINSES", "GERMS", "PARTY", "EAT", "LEFTOVER", "FOOD", "STINKY", "SULFUR", "GAS", "ROTTEN", "EGGS", "SNORE", "OPEN", "DRIER", "STINKIER", "BRUSH", "FLOSS", "BED", "CLEAN", "WATER", "TOMORROW", "SPICY", "BURN", "FOLLOW", "MISS"],
+ "next": "Why does spicy food burn?"
+}
