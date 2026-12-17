@@ -1,0 +1,19 @@
+{
+ "title": "Why Does Spicy Food Burn?",
+ "hook": "Why does spicy food burn?",
+ "lines": [
+  {"id": "F1", "scene": "inside", "who": "acid", "text": "Fire! Fire! Just kidding. I'm a hot pepper, and I'm not even hot!"},
+  {"id": "M1", "scene": "inside", "who": "stomach", "text": "Ow! I'm the Tongue, and I feel like I'm burning!"},
+  {"id": "F2", "scene": "inside", "who": "acid", "text": "It's a trick! My secret weapon is called capsaicin."},
+  {"id": "M2", "scene": "inside", "who": "stomach", "text": "It plugs into my heat sensors, the same ones that feel hot soup."},
+  {"id": "F3", "scene": "inside", "who": "acid", "text": "So your nerves tell the brain: your mouth is on fire!"},
+  {"id": "M3", "scene": "inside", "who": "stomach", "text": "And the brain believes it! So it turns on the body's cooling system."},
+  {"id": "F4", "scene": "person", "who": "acid", "text": "That's why your face sweats, your nose runs, and your eyes water!"},
+  {"id": "M4", "scene": "tips", "who": "stomach", "text": "So sip milk, because water just spreads the burn. Eat some bread or rice, and start mild."},
+  {"id": "F5", "scene": "tips", "who": "acid", "text": "Tomorrow: why do bruises change color? Follow so you don't miss it!"}
+ ],
+ "steps": {},
+ "fix": ["Sip milk, not water", "Eat some bread or rice", "Start mild, build up"],
+ "keywords": ["FIRE", "KIDDING", "HOT", "PEPPER", "OW", "TONGUE", "BURNING", "TRICK", "SECRET", "WEAPON", "CAPSAICIN", "PLUGS", "HEAT", "SENSORS", "SOUP", "NERVES", "BRAIN", "BELIEVES", "COOLING", "SYSTEM", "SWEATS", "NOSE", "RUNS", "EYES", "WATER", "MILK", "SPREADS", "BURN", "BREAD", "RICE", "MILD", "TOMORROW", "BRUISES", "CHANGE", "COLOR", "FOLLOW", "MISS"],
+ "next": "Why do bruises change color?"
+}
