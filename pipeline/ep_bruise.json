@@ -1,0 +1,19 @@
+{
+ "title": "Why Do Bruises Change Color?",
+ "hook": "Why do bruises change color?",
+ "lines": [
+  {"id": "F1", "scene": "inside", "who": "acid", "text": "Bonk! You just smacked your leg on the table!"},
+  {"id": "M1", "scene": "inside", "who": "stomach", "text": "Ouch! I'm the Skin. Tiny blood vessels under me just broke."},
+  {"id": "F2", "scene": "inside", "who": "acid", "text": "And I leaked out! I'm a blood cell, so the bruise looks red, then purple."},
+  {"id": "M2", "scene": "inside", "who": "stomach", "text": "Now my cleanup cells break you down, bit by bit."},
+  {"id": "F3", "scene": "inside", "who": "acid", "text": "Hey! As they do, my color turns green, then yellow!"},
+  {"id": "M3", "scene": "inside", "who": "stomach", "text": "Then brown, until it fades away in about two weeks."},
+  {"id": "F4", "scene": "person", "who": "acid", "text": "So every new color means your body is healing!"},
+  {"id": "M4", "scene": "tips", "who": "stomach", "text": "Put a cold pack on it, keep it raised, and see a doctor about bruises from nowhere."},
+  {"id": "F5", "scene": "tips", "who": "acid", "text": "Tomorrow: why do your teeth chatter? Follow so you don't miss it!"}
+ ],
+ "steps": {},
+ "fix": ["Cold pack, 15 minutes", "Keep it raised", "Odd bruises? See a doctor"],
+ "keywords": ["BONK", "SMACKED", "LEG", "TABLE", "OUCH", "SKIN", "BLOOD", "VESSELS", "BROKE", "LEAKED", "CELL", "BRUISE", "RED", "PURPLE", "CLEANUP", "CELLS", "BREAK", "COLOR", "GREEN", "YELLOW", "BROWN", "FADES", "TWO", "WEEKS", "HEALING", "COLD", "PACK", "RAISED", "DOCTOR", "NOWHERE", "TOMORROW", "TEETH", "CHATTER", "FOLLOW", "MISS"],
+ "next": "Why do your teeth chatter?"
+}
