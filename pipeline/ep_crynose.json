@@ -1,0 +1,19 @@
+{
+ "title": "Why Does Crying Make Your Nose Run?",
+ "hook": "Why does crying make your nose run?",
+ "lines": [
+  {"id": "F1", "scene": "inside", "who": "acid", "text": "Whee! I'm a Teardrop, and someone's crying, so here come lots of us!"},
+  {"id": "M1", "scene": "inside", "who": "stomach", "text": "I'm the Nose. And uh-oh, those tears are heading my way."},
+  {"id": "F2", "scene": "inside", "who": "acid", "text": "Every eye has a tiny drain hole in its inner corner!"},
+  {"id": "M2", "scene": "inside", "who": "stomach", "text": "That's the tear duct. It slides tears down a little tube, right into me."},
+  {"id": "F3", "scene": "inside", "who": "acid", "text": "Normally it's just a trickle. But crying sends a flood!"},
+  {"id": "M3", "scene": "inside", "who": "stomach", "text": "Too many tears! They spill down your cheeks and drip out of me. Drip, drip, drip!"},
+  {"id": "F4", "scene": "person", "who": "acid", "text": "So a runny nose when you cry is really your tears!"},
+  {"id": "M4", "scene": "tips", "who": "stomach", "text": "Blow your nose gently, sip some water, and rest a cool cloth on your eyes."},
+  {"id": "F5", "scene": "tips", "who": "acid", "text": "Tomorrow: why does your voice sound weird on recordings? Follow so you don't miss it!"}
+ ],
+ "steps": {},
+ "fix": ["Blow your nose gently", "Sip some water", "Cool cloth on your eyes"],
+ "keywords": ["WHEE", "TEARDROP", "CRYING", "NOSE", "TEARS", "WAY", "EYE", "DRAIN", "HOLE", "CORNER", "TEAR", "DUCT", "TUBE", "TRICKLE", "FLOOD", "SPILL", "CHEEKS", "DRIP", "RUNNY", "CRY", "BLOW", "GENTLY", "WATER", "COOL", "CLOTH", "EYES", "TOMORROW", "VOICE", "WEIRD", "RECORDINGS", "FOLLOW", "MISS"],
+ "next": "Why does your voice sound weird on recordings?"
+}
