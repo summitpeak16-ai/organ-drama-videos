@@ -1,0 +1,19 @@
+{
+ "title": "Why Do Your Teeth Chatter?",
+ "hook": "Why do your teeth chatter?",
+ "lines": [
+  {"id": "F1", "scene": "inside", "who": "acid", "text": "Brrr! I'm a snowflake, and I just made it freezing in here!"},
+  {"id": "M1", "scene": "inside", "who": "stomach", "text": "I'm the Jaw. And uh-oh, the brain just felt the cold."},
+  {"id": "F2", "scene": "inside", "who": "acid", "text": "Its thermostat yells: we're losing heat!"},
+  {"id": "M2", "scene": "inside", "who": "stomach", "text": "So it tells your muscles to squeeze and relax, super fast. That's shivering!"},
+  {"id": "F3", "scene": "inside", "who": "acid", "text": "And busy muscles make heat, like rubbing your hands!"},
+  {"id": "M3", "scene": "inside", "who": "stomach", "text": "My jaw muscles shiver too, so my teeth go clack, clack, clack!"},
+  {"id": "F4", "scene": "person", "who": "acid", "text": "So chattering teeth means your body's heater is on!"},
+  {"id": "M4", "scene": "tips", "who": "stomach", "text": "Add warm layers, sip a warm drink, and keep moving to warm up."},
+  {"id": "F5", "scene": "tips", "who": "acid", "text": "Tomorrow: why does crying make your nose run? Follow so you don't miss it!"}
+ ],
+ "steps": {},
+ "fix": ["Add warm layers", "Sip a warm drink", "Keep moving"],
+ "keywords": ["BRRR", "SNOWFLAKE", "FREEZING", "JAW", "BRAIN", "COLD", "THERMOSTAT", "LOSING", "HEAT", "MUSCLES", "SQUEEZE", "RELAX", "FAST", "SHIVERING", "BUSY", "RUBBING", "HANDS", "SHIVER", "TEETH", "CLACK", "CHATTERING", "HEATER", "WARM", "LAYERS", "DRINK", "MOVING", "TOMORROW", "CRYING", "NOSE", "RUN", "FOLLOW", "MISS"],
+ "next": "Why does crying make your nose run?"
+}
