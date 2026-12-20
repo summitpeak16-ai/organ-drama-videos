@@ -1,0 +1,19 @@
+{
+ "title": "Why Does Your Voice Sound Weird on Recordings?",
+ "hook": "Why does your recorded voice sound weird?",
+ "lines": [
+  {"id": "F1", "scene": "inside", "who": "acid", "text": "Hi! I'm a Sound Wave, and I just jumped out of your mouth!"},
+  {"id": "M1", "scene": "inside", "who": "stomach", "text": "I'm the Ear. When you talk, I hear you two ways at once."},
+  {"id": "F2", "scene": "inside", "who": "acid", "text": "One way is through the air, right into the ear hole!"},
+  {"id": "M2", "scene": "inside", "who": "stomach", "text": "The other way is through your skull. Your bones buzz, straight to your inner ear."},
+  {"id": "F3", "scene": "inside", "who": "acid", "text": "And that bone buzz makes your voice sound deeper!"},
+  {"id": "M3", "scene": "inside", "who": "stomach", "text": "But a recording only catches the air part. No bone buzz, so you sound higher and thinner!"},
+  {"id": "F4", "scene": "person", "who": "acid", "text": "So that weird voice is how everyone else hears you!"},
+  {"id": "M4", "scene": "tips", "who": "stomach", "text": "Listen to recordings often, speak slow and clear, and remember, everyone cringes."},
+  {"id": "F5", "scene": "tips", "who": "acid", "text": "Tomorrow: why do eyes look red in photos? Follow so you don't miss it!"}
+ ],
+ "steps": {},
+ "fix": ["Listen to recordings often", "Speak slow and clear", "Everyone cringes, it's normal"],
+ "keywords": ["SOUND", "WAVE", "MOUTH", "EAR", "TWO", "WAYS", "AIR", "HOLE", "SKULL", "BONES", "BUZZ", "INNER", "DEEPER", "RECORDING", "HIGHER", "THINNER", "WEIRD", "EVERYONE", "LISTEN", "RECORDINGS", "SLOW", "CLEAR", "CRINGES", "TOMORROW", "EYES", "RED", "PHOTOS", "FOLLOW", "MISS"],
+ "next": "Why do eyes look red in photos?"
+}
