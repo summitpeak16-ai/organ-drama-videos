@@ -1,0 +1,19 @@
+{
+ "title": "Why Do Eyes Look Red in Photos?",
+ "hook": "Why do eyes glow red in photos?",
+ "lines": [
+  {"id": "F1", "scene": "inside", "who": "acid", "text": "Hi! I'm a Camera Flash, and I'm zooming straight into your eye!"},
+  {"id": "M1", "scene": "inside", "who": "stomach", "text": "I'm the Eye. It's dark in here, so my pupil opened really wide."},
+  {"id": "F2", "scene": "inside", "who": "acid", "text": "So I fly right through the big pupil, all the way to the back!"},
+  {"id": "M2", "scene": "inside", "who": "stomach", "text": "Back here is the retina. It's packed with tiny blood vessels, so it's red."},
+  {"id": "F3", "scene": "inside", "who": "acid", "text": "I bounce off all that red and shoot straight back to the camera!"},
+  {"id": "M3", "scene": "inside", "who": "stomach", "text": "And a flash is too fast. My pupil can't shrink in time!"},
+  {"id": "F4", "scene": "person", "who": "acid", "text": "So the photo catches your red retina. Spooky red eyes!"},
+  {"id": "M4", "scene": "tips", "who": "stomach", "text": "Turn on more lights, use red-eye mode, and look just past the lens."},
+  {"id": "F5", "scene": "tips", "who": "acid", "text": "Tomorrow: why do your ears ring after a concert? Follow so you don't miss it!"}
+ ],
+ "steps": {},
+ "fix": ["Turn on more lights", "Use red-eye mode", "Look just past the lens"],
+ "keywords": ["CAMERA", "FLASH", "EYE", "DARK", "PUPIL", "WIDE", "BIG", "BACK", "RETINA", "BLOOD", "VESSELS", "RED", "BOUNCE", "FAST", "SHRINK", "TIME", "PHOTO", "SPOOKY", "LIGHTS", "RED-EYE", "MODE", "LENS", "TOMORROW", "EARS", "RING", "CONCERT", "FOLLOW", "MISS"],
+ "next": "Why do your ears ring after a concert?"
+}
