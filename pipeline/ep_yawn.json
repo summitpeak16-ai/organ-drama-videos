@@ -1,0 +1,100 @@
+{
+ "title": "Why Do Your Eyes Water When You Yawn?",
+ "hook": "Why do yawns make you cry?",
+ "lines": [
+  {
+   "id": "F1",
+   "scene": "inside",
+   "who": "acid",
+   "text": "Big yawn coming! Hold on tight, I'm Drippy the Tear!"
+  },
+  {
+   "id": "M1",
+   "scene": "inside",
+   "who": "stomach",
+   "text": "I'm your Tear Gland, right above your eye. When you yawn, your face scrunches up!"
+  },
+  {
+   "id": "F2",
+   "scene": "inside",
+   "who": "acid",
+   "text": "Whoa, everything's squeezing! What's happening?"
+  },
+  {
+   "id": "M2",
+   "scene": "inside",
+   "who": "stomach",
+   "text": "Those face muscles squeeze me tight. Squish! Out come the tears!"
+  },
+  {
+   "id": "F3",
+   "scene": "inside",
+   "who": "acid",
+   "text": "Can't I just slide down my little drain into the nose?"
+  },
+  {
+   "id": "M3",
+   "scene": "inside",
+   "who": "stomach",
+   "text": "Usually, yes! But the squeeze pinches the drain, so you spill over instead."
+  },
+  {
+   "id": "F4",
+   "scene": "person",
+   "who": "acid",
+   "text": "So that's why a big yawn looks like crying!"
+  },
+  {
+   "id": "M4",
+   "scene": "tips",
+   "who": "stomach",
+   "text": "It's harmless! Blink a few times, dab, don't rub, and get enough sleep."
+  },
+  {
+   "id": "F5",
+   "scene": "tips",
+   "who": "acid",
+   "text": "Tomorrow: why does your heart pound when you're scared? Follow so you don't miss it!"
+  }
+ ],
+ "steps": {},
+ "fix": [
+  "Blink a few times",
+  "Dab, don't rub",
+  "Get enough sleep"
+ ],
+ "keywords": [
+  "BIG",
+  "YAWN",
+  "DRIPPY",
+  "TEAR",
+  "EYE",
+  "FACE",
+  "SCRUNCHES",
+  "SQUEEZING",
+  "MUSCLES",
+  "PRESS",
+  "GLAND",
+  "SQUISH",
+  "TEARS",
+  "DRAIN",
+  "NOSE",
+  "PINCHES",
+  "SPILL",
+  "CRYING",
+  "HARMLESS",
+  "BLINK",
+  "DAB",
+  "RUB",
+  "SLEEP",
+  "TOMORROW",
+  "HEART",
+  "POUND",
+  "SCARED",
+  "FOLLOW",
+  "MISS",
+  "SCRUNCHES",
+  "TIGHT"
+ ],
+ "next": "Why does your heart pound when you're scared?"
+}
