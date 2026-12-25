@@ -1,0 +1,19 @@
+{
+ "title": "Why Does Your Heart Pound When You're Scared?",
+ "hook": "Why does fear make your heart pound?",
+ "lines": [
+  {"id": "F1", "scene": "inside", "who": "acid", "text": "A spider! Make way, I'm Addie the Adrenaline, rushing in!"},
+  {"id": "M1", "scene": "inside", "who": "stomach", "text": "I'm your Heart! Your brain spotted danger and called your adrenal glands."},
+  {"id": "F2", "scene": "inside", "who": "acid", "text": "That's me! They shot me into your blood. Now what?"},
+  {"id": "M2", "scene": "inside", "who": "stomach", "text": "Adrenaline tells me to beat faster and harder. Thump, thump, thump!"},
+  {"id": "F3", "scene": "inside", "who": "acid", "text": "Whoa, you're pumping like crazy! Why so much?"},
+  {"id": "M3", "scene": "inside", "who": "stomach", "text": "To rush extra blood and oxygen to your muscles, so you can run or fight!"},
+  {"id": "F4", "scene": "person", "who": "acid", "text": "So that pounding is your body getting ready to run!"},
+  {"id": "M4", "scene": "tips", "who": "stomach", "text": "To calm down, breathe out slowly, relax your shoulders, and remind yourself you're safe."},
+  {"id": "F5", "scene": "tips", "who": "acid", "text": "Tomorrow: why do you blush when you're embarrassed? Follow so you don't miss it!"}
+ ],
+ "steps": {},
+ "fix": ["Breathe out slowly", "Relax your shoulders", "Remind yourself you're safe"],
+ "keywords": ["SPIDER", "ADDIE", "ADRENALINE", "RUSHING", "HEART", "BRAIN", "DANGER", "ADRENAL", "GLANDS", "BLOOD", "FASTER", "HARDER", "THUMP", "PUMPING", "CRAZY", "OXYGEN", "MUSCLES", "RUN", "FIGHT", "POUNDING", "CALM", "BREATHE", "SLOWLY", "RELAX", "SHOULDERS", "SAFE", "TOMORROW", "BLUSH", "EMBARRASSED", "FOLLOW", "MISS"],
+ "next": "Why do you blush when you're embarrassed?"
+}
