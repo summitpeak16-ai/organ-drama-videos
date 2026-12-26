@@ -1,0 +1,19 @@
+{
+ "title": "Why Do You Blush When You're Embarrassed?",
+ "hook": "Why does your face turn red?",
+ "lines": [
+  {"id": "F1", "scene": "inside", "who": "acid", "text": "Oops, they tripped in front of everyone! It's me, Addie the Adrenaline, again!"},
+  {"id": "M1", "scene": "inside", "who": "stomach", "text": "I'm your Cheek! Embarrassment set off your brain's alarm, and it sent you here."},
+  {"id": "F2", "scene": "inside", "who": "acid", "text": "Wheee! I made it to your face. So what do I do?"},
+  {"id": "M2", "scene": "inside", "who": "stomach", "text": "You tell my tiny blood vessels to open wide. Look, they're getting bigger!"},
+  {"id": "F3", "scene": "inside", "who": "acid", "text": "Whoa, so much blood is rushing in!"},
+  {"id": "M3", "scene": "inside", "who": "stomach", "text": "My vessels sit close to the skin, so all that blood shows through as red!"},
+  {"id": "F4", "scene": "person", "who": "acid", "text": "So a blush is just extra blood in your cheeks!"},
+  {"id": "M4", "scene": "tips", "who": "stomach", "text": "To cool it down, take slow breaths, laugh it off, and sip some cool water."},
+  {"id": "F5", "scene": "tips", "who": "acid", "text": "Tomorrow: why do your pupils get bigger in the dark? Follow so you don't miss it!"}
+ ],
+ "steps": {},
+ "fix": ["Take slow breaths", "Laugh it off", "Sip some cool water"],
+ "keywords": ["OOPS", "TRIPPED", "EVERYONE", "ADDIE", "ADRENALINE", "CHEEK", "EMBARRASSMENT", "BRAIN'S", "ALARM", "WHEEE", "FACE", "TINY", "BLOOD", "VESSELS", "WIDE", "BIGGER", "WHOA", "RUSHING", "SKIN", "RED", "BLUSH", "CHEEKS", "COOL", "SLOW", "BREATHS", "LAUGH", "SIP", "WATER", "TOMORROW", "PUPILS", "DARK", "FOLLOW", "MISS"],
+ "next": "Why do your pupils get bigger in the dark?"
+}
