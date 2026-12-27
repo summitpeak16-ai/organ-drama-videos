@@ -1,0 +1,19 @@
+{
+ "title": "Why Do Your Pupils Get Bigger in the Dark?",
+ "hook": "Why do pupils grow in the dark?",
+ "lines": [
+  {"id": "F1", "scene": "inside", "who": "acid", "text": "Hey, who turned off the lights? I'm Lumi, a tiny ray of light!"},
+  {"id": "M1", "scene": "inside", "who": "stomach", "text": "I'm your Iris, the colorful ring in your eye. My black hole in the middle is your pupil."},
+  {"id": "F2", "scene": "inside", "who": "acid", "text": "It's so dark! Only a few light rays can get in."},
+  {"id": "M2", "scene": "inside", "who": "stomach", "text": "Watch this! My tiny muscles pull the pupil open wide. Bigger door, more light!"},
+  {"id": "F3", "scene": "inside", "who": "acid", "text": "Wheee! Now we all zoom through to the back!"},
+  {"id": "M3", "scene": "inside", "who": "stomach", "text": "More light hits your retina, so you see better. In bright light, I shrink it again!"},
+  {"id": "F4", "scene": "person", "who": "acid", "text": "So big pupils just let in more light!"},
+  {"id": "M4", "scene": "tips", "who": "stomach", "text": "Give your eyes time to adjust, never stare at the sun, and wear sunglasses outside."},
+  {"id": "F5", "scene": "tips", "who": "acid", "text": "Tomorrow: why do you get dizzy after spinning? Follow so you don't miss it!"}
+ ],
+ "steps": {},
+ "fix": ["Give eyes time to adjust", "Never stare at the sun", "Wear sunglasses outside"],
+ "keywords": ["LIGHTS", "LUMI", "RAY", "LIGHT", "IRIS", "COLORFUL", "RING", "EYE", "BLACK", "HOLE", "PUPIL", "DARK", "FEW", "RAYS", "WATCH", "MUSCLES", "OPEN", "WIDE", "BIGGER", "DOOR", "WHEEE", "ZOOM", "BACK", "RETINA", "BETTER", "BRIGHT", "SHRINK", "BIG", "PUPILS", "ADJUST", "NEVER", "SUN", "SUNGLASSES", "TOMORROW", "DIZZY", "SPINNING", "FOLLOW", "MISS"],
+ "next": "Why do you get dizzy after spinning?"
+}
