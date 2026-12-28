@@ -1,0 +1,19 @@
+{
+ "title": "Why Do You Get Dizzy After Spinning?",
+ "hook": "Why does spinning make you dizzy?",
+ "lines": [
+  {"id": "F1", "scene": "inside", "who": "acid", "text": "Wheee! Spin again! I'm Swirly, a drop of fluid in your ear!"},
+  {"id": "M1", "scene": "inside", "who": "stomach", "text": "I'm your Inner Ear. My three loops are full of fluid, and they feel you spin."},
+  {"id": "F2", "scene": "inside", "who": "acid", "text": "When you spin, I swirl around the loops and bend these tiny hairs!"},
+  {"id": "M2", "scene": "inside", "who": "stomach", "text": "The hairs tell your brain we're spinning. Okay, now stop!"},
+  {"id": "F3", "scene": "inside", "who": "acid", "text": "I can't stop! I'm still sloshing around!"},
+  {"id": "M3", "scene": "inside", "who": "stomach", "text": "So your brain thinks you're still spinning, but your eyes say you stopped. That mix-up makes you dizzy!"},
+  {"id": "F4", "scene": "person", "who": "acid", "text": "So the room spins until I settle down!"},
+  {"id": "M4", "scene": "tips", "who": "stomach", "text": "Spin slowly, stare at one still spot, and sit down until it passes."},
+  {"id": "F5", "scene": "tips", "who": "acid", "text": "Tomorrow: why does your nose get stuffy when you lie down? Follow so you don't miss it!"}
+ ],
+ "steps": {},
+ "fix": ["Spin slowly", "Stare at one still spot", "Sit until it passes"],
+ "keywords": ["WHEEE", "SPIN", "SWIRLY", "FLUID", "EAR", "INNER", "THREE", "LOOPS", "SWIRL", "BEND", "TINY", "HAIRS", "BRAIN", "SPINNING", "STOP", "CAN'T", "STILL", "SLOSHING", "EYES", "STOPPED", "MIX-UP", "DIZZY", "ROOM", "SPINS", "SETTLE", "SLOWLY", "STARE", "SPOT", "SIT", "PASSES", "TOMORROW", "NOSE", "STUFFY", "LIE", "FOLLOW", "MISS"],
+ "next": "Why does your nose get stuffy when you lie down?"
+}
