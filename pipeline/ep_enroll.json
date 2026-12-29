@@ -1,0 +1,19 @@
+{
+ "title": "Is It Too Late to Get Health Insurance in California?",
+ "hook": "Too late to get health insurance?",
+ "lines": [
+  {"id": "F1", "scene": "inside", "who": "acid", "text": "Help! Is it too late to get health insurance? I'm Penny, your money!"},
+  {"id": "M1", "scene": "inside", "who": "stomach", "text": "I'm Coverage, your shield. In California, open enrollment runs from November first to January thirty-first."},
+  {"id": "F2", "scene": "inside", "who": "acid", "text": "So I can still sign up in January?"},
+  {"id": "M2", "scene": "inside", "who": "stomach", "text": "Yes! Pick a plan by January thirty-first, and your coverage starts February first."},
+  {"id": "F3", "scene": "inside", "who": "acid", "text": "And if I miss it? The gate slams shut!"},
+  {"id": "M3", "scene": "inside", "who": "stomach", "text": "Then you wait until next fall, unless you have a big life change, like moving or losing your job's plan."},
+  {"id": "F4", "scene": "person", "who": "acid", "text": "And lots of people get help paying!"},
+  {"id": "M4", "scene": "tips", "who": "stomach", "text": "Enroll by January thirty-first, check for financial help, and after a life change, you get sixty days."},
+  {"id": "F5", "scene": "tips", "who": "acid", "text": "Tomorrow: what is a deductible? Follow so you don't miss it!"}
+ ],
+ "steps": {},
+ "fix": ["Enroll by Jan. 31", "Check for financial help", "Life change? 60 days"],
+ "keywords": ["HELP", "TOO", "LATE", "HEALTH", "INSURANCE", "PENNY", "MONEY", "COVERAGE", "SHIELD", "CALIFORNIA", "OPEN", "ENROLLMENT", "NOVEMBER", "JANUARY", "31ST", "THIRTY-FIRST", "STILL", "YES", "PLAN", "STARTS", "FEBRUARY", "1ST", "FIRST", "MISS", "GATE", "SLAMS", "SHUT", "WAIT", "FALL", "LIFE", "CHANGE", "MOVING", "JOB'S", "PAYING", "ENROLL", "FINANCIAL", "SIXTY", "60", "DAYS", "TOMORROW", "DEDUCTIBLE", "FOLLOW", "MISS"],
+ "next": "What is a deductible?"
+}
