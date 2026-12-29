@@ -1,0 +1,19 @@
+{
+ "title": "Why Does Your Nose Get Stuffy When You Lie Down?",
+ "hook": "Why does lying down stuff your nose?",
+ "lines": [
+  {"id": "F1", "scene": "inside", "who": "acid", "text": "Wheee! You lay down, so I'm sliding into your nose! I'm Ruby, a drop of blood!"},
+  {"id": "M1", "scene": "inside", "who": "stomach", "text": "Hi Ruby, I'm your Nose. Inside me are soft cushions full of tiny blood vessels."},
+  {"id": "F2", "scene": "inside", "who": "acid", "text": "When you stand, gravity pulls me back down. But lying flat, I flood right in!"},
+  {"id": "M2", "scene": "inside", "who": "stomach", "text": "More blood makes my cushions swell up. Now the air tunnel gets narrow!"},
+  {"id": "F3", "scene": "inside", "who": "acid", "text": "And the mucus pools up instead of draining away!"},
+  {"id": "M3", "scene": "inside", "who": "stomach", "text": "So air squeezes through a tiny gap. That's the stuffy feeling."},
+  {"id": "F4", "scene": "person", "who": "acid", "text": "So that's why you breathe through your mouth at night!"},
+  {"id": "M4", "scene": "tips", "who": "stomach", "text": "Prop your head up on a pillow, try a saline spray, and keep the air moist."},
+  {"id": "F5", "scene": "tips", "who": "acid", "text": "Tomorrow: why do you get butterflies in your stomach? Follow so you don't miss it!"}
+ ],
+ "steps": {},
+ "fix": ["Prop your head up", "Saline spray", "Moist air"],
+ "keywords": ["WHEEE", "LAY", "SLIDING", "NOSE", "RUBY", "BLOOD", "CUSHIONS", "VESSELS", "GRAVITY", "FLAT", "FLOOD", "SWELL", "NARROW", "TUNNEL", "MUCUS", "POOLS", "DRAINING", "SQUEEZES", "TINY", "GAP", "STUFFY", "MOUTH", "NIGHT", "PROP", "PILLOW", "SALINE", "MOIST", "TOMORROW", "BUTTERFLIES", "STOMACH", "FOLLOW", "MISS"],
+ "next": "Why do you get butterflies in your stomach?"
+}
