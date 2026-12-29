@@ -1,0 +1,105 @@
+{
+ "title": "What Is a Deductible? California Health Insurance Explained",
+ "hook": "What even is a deductible?",
+ "lines": [
+  {
+   "id": "F1",
+   "scene": "inside",
+   "who": "acid",
+   "text": "[gasps] What even is a deductible? I'm Penny, your money!"
+  },
+  {
+   "id": "M1",
+   "scene": "inside",
+   "who": "stomach",
+   "text": "[warm] I'm Coverage, your shield. A deductible is what you pay for covered care before I start paying."
+  },
+  {
+   "id": "F2",
+   "scene": "inside",
+   "who": "acid",
+   "text": "So I fill this jar first?"
+  },
+  {
+   "id": "M2",
+   "scene": "inside",
+   "who": "stomach",
+   "text": "Yep! Every covered bill drops in. Once it's full, I jump in and help pay."
+  },
+  {
+   "id": "F3",
+   "scene": "inside",
+   "who": "acid",
+   "text": "[worried] And my monthly premium? Does that go in?"
+  },
+  {
+   "id": "M3",
+   "scene": "inside",
+   "who": "stomach",
+   "text": "[gently] Nope! Your premium keeps your plan active. And checkups are free, even before the jar fills."
+  },
+  {
+   "id": "F4",
+   "scene": "person",
+   "who": "acid",
+   "text": "[excited] Some plans cover certain visits with a copay, before the deductible!"
+  },
+  {
+   "id": "M4",
+   "scene": "tips",
+   "who": "stomach",
+   "text": "Know your deductible, use free checkups, and compare plans by January thirty-first."
+  },
+  {
+   "id": "F5",
+   "scene": "tips",
+   "who": "acid",
+   "text": "Tomorrow: copay versus coinsurance? Follow so you don't miss it!"
+  }
+ ],
+ "steps": {},
+ "fix": [
+  "Know your deductible",
+  "Use free checkups",
+  "Compare plans by Jan. 31"
+ ],
+ "keywords": [
+  "DEDUCTIBLE",
+  "PENNY",
+  "MONEY",
+  "COVERAGE",
+  "SHIELD",
+  "PAY",
+  "COVERED",
+  "CARE",
+  "PLAN",
+  "JAR",
+  "FIRST",
+  "BILL",
+  "FULL",
+  "JUMP",
+  "HELP",
+  "PREMIUM",
+  "MONTHLY",
+  "NOPE",
+  "ACTIVE",
+  "PREVENTIVE",
+  "CHECKUPS",
+  "FREE",
+  "COPAY",
+  "VISITS",
+  "CHECK",
+  "COMPARE",
+  "JANUARY",
+  "31ST",
+  "TOMORROW",
+  "COINSURANCE",
+  "FOLLOW",
+  "MISS",
+  "YEP",
+  "KNOW",
+  "FILLS",
+  "EVERY"
+ ],
+ "next": "Copay vs coinsurance?"
+}
