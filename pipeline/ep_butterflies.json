@@ -1,0 +1,19 @@
+{
+ "title": "Why Do You Get Butterflies in Your Stomach?",
+ "hook": "Why do nerves give you butterflies?",
+ "lines": [
+  {"id": "F1", "scene": "inside", "who": "acid", "text": "Zoom! Big test today, so I'm racing to your belly! I'm Addie, the adrenaline!"},
+  {"id": "M1", "scene": "inside", "who": "stomach", "text": "Hi Addie, I'm your Stomach. Whoa, what's the big rush?"},
+  {"id": "F2", "scene": "inside", "who": "acid", "text": "Your brain sensed stress, so I'm shouting: danger! Send the blood to the muscles!"},
+  {"id": "M2", "scene": "inside", "who": "stomach", "text": "Oh no, my blood is draining away! My digestion slows right down."},
+  {"id": "F3", "scene": "inside", "who": "acid", "text": "And your gut nerves are buzzing with the brain's alarm signals!"},
+  {"id": "M3", "scene": "inside", "who": "stomach", "text": "Less blood, tight muscles, buzzing nerves. I feel all fluttery. Butterflies!"},
+  {"id": "F4", "scene": "person", "who": "acid", "text": "So that's why your tummy flutters before a big moment!"},
+  {"id": "M4", "scene": "tips", "who": "stomach", "text": "Take slow deep breaths, go for a short walk, and talk it out with someone."},
+  {"id": "F5", "scene": "tips", "who": "acid", "text": "Tomorrow: why does salty food make you thirsty? Follow so you don't miss it!"}
+ ],
+ "steps": {},
+ "fix": ["Slow deep breaths", "Take a short walk", "Talk it out"],
+ "keywords": ["ZOOM", "TEST", "RACING", "BELLY", "ADDIE", "ADRENALINE", "STOMACH", "RUSH", "BRAIN", "STRESS", "DANGER", "BLOOD", "MUSCLES", "DRAINING", "DIGESTION", "SLOWS", "GUT", "NERVES", "BUZZING", "ALARM", "TIGHT", "FLUTTERY", "BUTTERFLIES", "TUMMY", "FLUTTERS", "BIG", "BREATHS", "WALK", "TALK", "TOMORROW", "SALTY", "THIRSTY", "FOLLOW", "MISS"],
+ "next": "Why does salty food make you thirsty?"
+}
