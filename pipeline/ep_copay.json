@@ -1,0 +1,104 @@
+{
+ "title": "Copay vs Coinsurance? California Health Insurance Explained",
+ "hook": "Copay or coinsurance?",
+ "lines": [
+  {
+   "id": "F1",
+   "scene": "inside",
+   "who": "acid",
+   "text": "[gasps] Copay or coinsurance? What's the difference?"
+  },
+  {
+   "id": "M1",
+   "scene": "inside",
+   "who": "stomach",
+   "text": "[warm] I'm Coverage, your shield. A copay is a fixed amount, like twenty dollars for a visit."
+  },
+  {
+   "id": "F2",
+   "scene": "inside",
+   "who": "acid",
+   "text": "So the price tag stays the same?"
+  },
+  {
+   "id": "M2",
+   "scene": "inside",
+   "who": "stomach",
+   "text": "Yep! Same flat amount each time, no matter how big the full bill is."
+  },
+  {
+   "id": "F3",
+   "scene": "inside",
+   "who": "acid",
+   "text": "[curious] And coinsurance?"
+  },
+  {
+   "id": "M3",
+   "scene": "inside",
+   "who": "stomach",
+   "text": "[gently] Coinsurance is a percentage, usually after your deductible. Twenty percent of a big bill is a bigger slice!"
+  },
+  {
+   "id": "F4",
+   "scene": "person",
+   "who": "acid",
+   "text": "[excited] Your plan summary shows which visits get a copay, and which get coinsurance!"
+  },
+  {
+   "id": "M4",
+   "scene": "tips",
+   "who": "stomach",
+   "text": "Know your copays, watch the percentage, and compare plans by January thirty-first."
+  },
+  {
+   "id": "F5",
+   "scene": "tips",
+   "who": "acid",
+   "text": "[excited] Tomorrow: what's an out-of-pocket max? Follow so you don't miss it!"
+  }
+ ],
+ "steps": {},
+ "fix": [
+  "Know your copays",
+  "Coinsurance = a %",
+  "Compare plans by Jan. 31"
+ ],
+ "keywords": [
+  "COPAY",
+  "COINSURANCE",
+  "DIFFERENCE",
+  "COVERAGE",
+  "SHIELD",
+  "FIXED",
+  "AMOUNT",
+  "$20",
+  "VISIT",
+  "PRICE",
+  "SAME",
+  "FLAT",
+  "BILL",
+  "FULL",
+  "BIG",
+  "PERCENTAGE",
+  "DEDUCTIBLE",
+  "20%",
+  "BIGGER",
+  "SLICE",
+  "PLAN",
+  "SUMMARY",
+  "KNOW",
+  "COPAYS",
+  "WATCH",
+  "COMPARE",
+  "JANUARY",
+  "31ST",
+  "TOMORROW",
+  "OUT-OF-POCKET",
+  "MAX",
+  "FOLLOW",
+  "MISS",
+  "YEP",
+  "PENNY"
+ ],
+ "next": "What's an out-of-pocket max?"
+}
