@@ -1,3 +1,4 @@
 # Insurance Drama post log (date = America/Los_Angeles day it goes public)
 - in01 | 2026-12-29 | Too Late for Health Insurance in California? | https://www.youtube.com/watch?v=FDSQsRg8xTI
 - in02 | 2026-12-29 | What's a Deductible? California Health Insurance 💰 | https://www.youtube.com/watch?v=0CoWLR6n_18
+- in03 | 2026-12-30 | Copay vs Coinsurance? California Insurance 💸 #shorts | https://www.youtube.com/watch?v=oUp89HRSQso
