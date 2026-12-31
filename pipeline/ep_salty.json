@@ -1,0 +1,19 @@
+{
+ "title": "Why Does Salty Food Make You Thirsty?",
+ "hook": "Why does salt make you thirsty?",
+ "lines": [
+  {"id": "F1", "scene": "inside", "who": "acid", "text": "Splash! Salty chips just landed, and I'm riding into your blood! I'm Sally, the salt!"},
+  {"id": "M1", "scene": "inside", "who": "stomach", "text": "Hi Sally, I'm your Brain. Whoa, your blood is getting really salty."},
+  {"id": "F2", "scene": "inside", "who": "acid", "text": "Yep! And salt pulls water toward it, right out of your cells!"},
+  {"id": "M2", "scene": "inside", "who": "stomach", "text": "Oh no, the cells are shrinking! Even my thirst sensors feel them drying out."},
+  {"id": "F3", "scene": "inside", "who": "acid", "text": "So you sound the alarm: drink water, now!"},
+  {"id": "M3", "scene": "inside", "who": "stomach", "text": "And I tell the kidneys to hold on to water too. That's thirst!"},
+  {"id": "F4", "scene": "person", "who": "acid", "text": "So that's why salty snacks make you grab a drink!"},
+  {"id": "M4", "scene": "tips", "who": "stomach", "text": "Drink water with salty snacks, check labels for sodium, and eat juicy fruits and veggies."},
+  {"id": "F5", "scene": "tips", "who": "acid", "text": "Tomorrow: why do cuts turn into scabs? Follow so you don't miss it!"}
+ ],
+ "steps": {},
+ "fix": ["Water with salty snacks", "Check labels for sodium", "Eat juicy fruits & veggies"],
+ "keywords": ["SPLASH", "SALTY", "CHIPS", "BLOOD", "SALLY", "SALT", "BRAIN", "WATER", "CELLS", "SHRINKING", "THIRST", "SENSORS", "DRYING", "ALARM", "DRINK", "NOW", "KIDNEYS", "HOLD", "SNACKS", "LABELS", "SODIUM", "JUICY", "FRUITS", "VEGGIES", "TOMORROW", "CUTS", "SCABS", "FOLLOW", "MISS"],
+ "next": "Why do cuts turn into scabs?"
+}
