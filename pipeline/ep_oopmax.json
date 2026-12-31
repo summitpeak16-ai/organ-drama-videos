@@ -1,0 +1,103 @@
+{
+ "title": "What's an Out-of-Pocket Max? California Health Insurance Explained",
+ "hook": "What's an out-of-pocket max?",
+ "lines": [
+  {
+   "id": "F1",
+   "scene": "inside",
+   "who": "acid",
+   "text": "[gasps] What's an out-of-pocket max?"
+  },
+  {
+   "id": "M1",
+   "scene": "inside",
+   "who": "stomach",
+   "text": "[warm] I'm Coverage, your shield. It's the most you pay for covered, in-network care in one year."
+  },
+  {
+   "id": "F2",
+   "scene": "inside",
+   "who": "acid",
+   "text": "So my deductible, copays and coinsurance all count?"
+  },
+  {
+   "id": "M2",
+   "scene": "inside",
+   "who": "stomach",
+   "text": "Yep! Each one fills the meter. Hit the max, and your plan pays one hundred percent of covered care."
+  },
+  {
+   "id": "F3",
+   "scene": "inside",
+   "who": "acid",
+   "text": "[curious] What doesn't count?"
+  },
+  {
+   "id": "M3",
+   "scene": "inside",
+   "who": "stomach",
+   "text": "[gently] Your monthly premiums, out-of-network care, and services your plan doesn't cover."
+  },
+  {
+   "id": "F4",
+   "scene": "person",
+   "who": "acid",
+   "text": "[excited] Your max is listed in your plan summary. Compare it before you pick a plan!"
+  },
+  {
+   "id": "M4",
+   "scene": "tips",
+   "who": "stomach",
+   "text": "Check your max, stay in network, and sign up by January thirty-first."
+  },
+  {
+   "id": "F5",
+   "scene": "tips",
+   "who": "acid",
+   "text": "[excited] Tomorrow: HMO or PPO? Follow so you don't miss it!"
+  }
+ ],
+ "steps": {},
+ "fix": [
+  "Check your max",
+  "Stay in network",
+  "Sign up by Jan. 31"
+ ],
+ "keywords": [
+  "OUT-OF-POCKET",
+  "MAX",
+  "COVERAGE",
+  "SHIELD",
+  "MOST",
+  "PAY",
+  "COVERED",
+  "IN-NETWORK",
+  "YEAR",
+  "DEDUCTIBLE",
+  "COPAYS",
+  "COINSURANCE",
+  "COUNT",
+  "METER",
+  "100%",
+  "PLAN",
+  "PREMIUMS",
+  "OUT-OF-NETWORK",
+  "SERVICES",
+  "SUMMARY",
+  "COMPARE",
+  "CHECK",
+  "STAY",
+  "NETWORK",
+  "SIGN",
+  "JANUARY",
+  "31ST",
+  "TOMORROW",
+  "HMO",
+  "PPO",
+  "FOLLOW",
+  "MISS",
+  "YEP",
+  "PENNY"
+ ],
+ "next": "HMO or PPO?"
+}
