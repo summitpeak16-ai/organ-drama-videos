@@ -1,0 +1,19 @@
+{
+ "title": "HMO or PPO? California Health Insurance Explained",
+ "hook": "HMO or PPO: what's the difference?",
+ "lines": [
+  {"id": "F1", "scene": "inside", "who": "acid", "text": "[gasps] HMO or PPO? What's the difference?"},
+  {"id": "M1", "scene": "inside", "who": "stomach", "text": "[warm] I'm Coverage. An HMO keeps you inside its network, with a main doctor who guides your care."},
+  {"id": "F2", "scene": "inside", "who": "acid", "text": "[curious] What if I need a specialist?"},
+  {"id": "M2", "scene": "inside", "who": "stomach", "text": "With an HMO, you usually need a referral first. And care outside the network isn't covered, except emergencies."},
+  {"id": "F3", "scene": "inside", "who": "acid", "text": "[excited] And a PPO?"},
+  {"id": "M3", "scene": "inside", "who": "stomach", "text": "A PPO skips the referral, and you can go out of network. But that costs more, and premiums are usually higher."},
+  {"id": "F4", "scene": "person", "who": "acid", "text": "[excited] Love your doctor? Check they're in the plan's network before you pick!"},
+  {"id": "M4", "scene": "tips", "who": "stomach", "text": "Check your doctors, compare premiums, and sign up by January thirty-first."},
+  {"id": "F5", "scene": "tips", "who": "acid", "text": "[excited] Tomorrow: Bronze, Silver or Gold? Follow so you don't miss it!"}
+ ],
+ "steps": {},
+ "fix": ["Check your doctors", "Compare premiums", "Sign up by Jan. 31"],
+ "keywords": ["HMO","PPO","DIFFERENCE","COVERAGE","NETWORK","MAIN","DOCTOR","CARE","SPECIALIST","REFERRAL","OUTSIDE","COVERED","EMERGENCIES","SKIPS","OUT","COSTS","MORE","PREMIUMS","HIGHER","DOCTORS","PLAN'S","CHECK","COMPARE","SIGN","JANUARY","31ST","TOMORROW","BRONZE","SILVER","GOLD","FOLLOW","MISS","PICK"],
+ "next": "Bronze, Silver or Gold?"
+}
