@@ -1,0 +1,19 @@
+{
+ "title": "Why Do Cuts Turn Into Scabs?",
+ "hook": "Why do cuts turn into scabs?",
+ "lines": [
+  {"id": "F1", "scene": "inside", "who": "acid", "text": "Ouch, a paper cut! Emergency! I'm Patty the Platelet, rushing to the rescue!"},
+  {"id": "M1", "scene": "inside", "who": "stomach", "text": "Hi Patty, I'm your Skin. There's a gap in me, and blood is leaking out!"},
+  {"id": "F2", "scene": "inside", "who": "acid", "text": "Don't worry! My platelet friends and I stick together and plug the hole!"},
+  {"id": "M2", "scene": "inside", "who": "stomach", "text": "Nice! Now the blood spins sticky threads called fibrin, like a net."},
+  {"id": "F3", "scene": "inside", "who": "acid", "text": "The net catches red blood cells. That's a clot!"},
+  {"id": "M3", "scene": "inside", "who": "stomach", "text": "Then the clot dries and hardens on top. That's a scab, my shield!"},
+  {"id": "F4", "scene": "person", "who": "acid", "text": "And new skin grows back under the scab. So don't pick it!"},
+  {"id": "M4", "scene": "tips", "who": "stomach", "text": "Wash it gently with water, keep it covered, and don't pick the scab."},
+  {"id": "F5", "scene": "tips", "who": "acid", "text": "Tomorrow: why do you get cavities? Follow so you don't miss it!"}
+ ],
+ "steps": {},
+ "fix": ["Wash gently with water", "Keep it covered", "Don't pick the scab"],
+ "keywords": ["OUCH", "PAPER", "CUT", "EMERGENCY", "PATTY", "PLATELET", "RESCUE", "SKIN", "GAP", "BLOOD", "LEAKING", "STICK", "PLUG", "HOLE", "STICKY", "THREADS", "FIBRIN", "NET", "RED", "CELLS", "CLOT", "DRIES", "HARDENS", "SCAB", "SHIELD", "NEW", "GROWS", "PICK", "WASH", "WATER", "COVERED", "TOMORROW", "CAVITIES", "FOLLOW", "MISS"],
+ "next": "Why do you get cavities?"
+}
