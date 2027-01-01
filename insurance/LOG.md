@@ -3,3 +3,4 @@
 - in02 | 2026-12-29 | What's a Deductible? California Health Insurance 💰 | https://www.youtube.com/watch?v=0CoWLR6n_18
 - in03 | 2026-12-30 | Copay vs Coinsurance? California Insurance 💸 #shorts | https://www.youtube.com/watch?v=oUp89HRSQso
 - in04 | 2026-12-31 | What's an Out-of-Pocket Max? CA Insurance 💰 #shorts | https://www.youtube.com/watch?v=l3DJeT9sSGk
+- in05 | 2027-01-01 | HMO vs PPO: What's the Difference? CA 🤔 #shorts | https://www.youtube.com/watch?v=QLGmUtsJJHs
