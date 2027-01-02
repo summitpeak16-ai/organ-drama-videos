@@ -4,3 +4,4 @@
 - in03 | 2026-12-30 | Copay vs Coinsurance? California Insurance 💸 #shorts | https://www.youtube.com/watch?v=oUp89HRSQso
 - in04 | 2026-12-31 | What's an Out-of-Pocket Max? CA Insurance 💰 #shorts | https://www.youtube.com/watch?v=l3DJeT9sSGk
 - in05 | 2027-01-01 | HMO vs PPO: What's the Difference? CA 🤔 #shorts | https://www.youtube.com/watch?v=QLGmUtsJJHs
+- in06 | 2027-01-02 | Is Platinum Insurance Worth It? California 💰 #shorts | PENDING: vidIQ post cfe1376b-331c-42d2-86d6-dab906b2db81 still retrying (YouTube rate limit) at 00:40 PT
