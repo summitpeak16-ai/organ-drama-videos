@@ -1,0 +1,19 @@
+{
+ "title": "Bronze, Silver, Gold or Platinum? California Health Insurance Explained",
+ "hook": "What do the metal levels mean?",
+ "lines": [
+  {"id": "F1", "scene": "inside", "who": "acid", "text": "[gasps] Bronze, Silver, Gold or Platinum? What do the metals mean?"},
+  {"id": "M1", "scene": "inside", "who": "stomach", "text": "[warm] I'm Coverage. The metal isn't about quality. Every level covers the same essential benefits."},
+  {"id": "F2", "scene": "inside", "who": "acid", "text": "[curious] So what's different?"},
+  {"id": "M2", "scene": "inside", "who": "stomach", "text": "How the costs are split. On average, Bronze pays sixty percent of your care, Silver seventy, Gold eighty, and Platinum ninety."},
+  {"id": "F3", "scene": "inside", "who": "acid", "text": "[excited] So Platinum is best?"},
+  {"id": "M3", "scene": "inside", "who": "stomach", "text": "Not always. Higher metals cost more every month, but less when you get care. Bronze is the opposite."},
+  {"id": "F4", "scene": "person", "who": "acid", "text": "[excited] Lower income? Silver can come with extra savings that cut your costs even more!"},
+  {"id": "M4", "scene": "tips", "who": "stomach", "text": "Think about how often you need care, compare the total cost, and sign up by January thirty-first."},
+  {"id": "F5", "scene": "tips", "who": "acid", "text": "[excited] Tomorrow: what's a premium? Follow so you don't miss it!"}
+ ],
+ "steps": {},
+ "fix": ["How often do you need care?", "Compare the total cost", "Sign up by Jan. 31"],
+ "keywords": ["BRONZE","SILVER","GOLD","PLATINUM","METALS","METAL","COVERAGE","QUALITY","SAME","BENEFITS","DIFFERENT","COSTS","SPLIT","60%","70","80","90","60","AVERAGE","BEST","HIGHER","MONTH","LESS","CARE","OPPOSITE","LOWER","INCOME","EXTRA","SAVINGS","TOTAL","COST","SIGN","JANUARY","31ST","TOMORROW","PREMIUM","FOLLOW","MISS"],
+ "next": "What's a premium?"
+}
