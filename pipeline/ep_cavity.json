@@ -1,0 +1,19 @@
+{
+ "title": "Why Do You Get Cavities?",
+ "hook": "Why do you get cavities?",
+ "lines": [
+  {"id": "F1", "scene": "inside", "who": "acid", "text": "Sugar alert! Candy just landed on your teeth! I'm Sally the Saliva!"},
+  {"id": "M1", "scene": "inside", "who": "stomach", "text": "Hi Sally, I'm your Tooth. Uh oh, the plaque bacteria are waking up!"},
+  {"id": "F2", "scene": "inside", "who": "acid", "text": "Ew! They're munching the sugar and spitting out acid!"},
+  {"id": "M2", "scene": "inside", "who": "stomach", "text": "That acid melts my hard enamel shell, bit by bit."},
+  {"id": "F3", "scene": "inside", "who": "acid", "text": "I'll wash the acid away! But with sugar all day long..."},
+  {"id": "M3", "scene": "inside", "who": "stomach", "text": "The acid wins and digs a tiny hole. That's a cavity!"},
+  {"id": "F4", "scene": "person", "who": "acid", "text": "And a cavity can't heal by itself. A dentist has to fill it!"},
+  {"id": "M4", "scene": "tips", "who": "stomach", "text": "Brush twice a day with fluoride toothpaste, floss every day, and cut back on sugary snacks."},
+  {"id": "F5", "scene": "tips", "who": "acid", "text": "Tomorrow: why does your mouth water when you smell food? Follow so you don't miss it!"}
+ ],
+ "steps": {},
+ "fix": ["Brush with fluoride 2x a day", "Floss every day", "Cut back on sugary snacks"],
+ "keywords": ["SUGAR", "ALERT", "CANDY", "TEETH", "SALLY", "SALIVA", "TOOTH", "PLAQUE", "BACTERIA", "WAKING", "MUNCHING", "ACID", "MELTS", "HARD", "ENAMEL", "SHELL", "WASH", "AWAY", "DAY", "WINS", "TINY", "HOLE", "CAVITY", "HEAL", "DENTIST", "FILL", "BRUSH", "TWICE", "FLUORIDE", "FLOSS", "CUT", "SUGARY", "TOMORROW", "MOUTH", "WATER", "SMELL", "FOOD", "FOLLOW", "MISS"],
+ "next": "Why does your mouth water when you smell food?"
+}
